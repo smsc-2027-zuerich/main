@@ -7,10 +7,32 @@
 <title>Medicine at its Limits — SMSC Zürich 2027</title>
 <meta name="description" content="Student medical conference by students, for students. 9–11 April 2027 in Zürich. Deep Space, Deep Sea, High Altitude, Emergency Medicine.">
 <meta name="theme-color" content="#23022E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/SpaceGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Gambetta-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="mobile.css">
+<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="mobile.css?v=8">
+<!-- Sender.net newsletter (form e9eb7e66db56b88cZeA) -->
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('ad2f8441bc6645')
+</script>
 </head>
 <body>
 
@@ -159,25 +181,32 @@
   <h2>Thank you to our sponsors</h2>
   <div class="slider slider--sponsors" data-speed="40" data-hover-speed="40">
     <div class="slider__track">
-      <span class="sponsor">[LOGO]</span><span class="sponsor">[LOGO]</span><span class="sponsor">[LOGO]</span>
-      <span class="sponsor">[LOGO]</span><span class="sponsor">[LOGO]</span><span class="sponsor">[LOGO]</span>
+      <span class="sponsor"><img src="assets/img/sponsors/SAMW_Logo_CMYK_Positiv.webp" alt="SAMW – Swiss Academy of Medical Sciences" loading="eager" decoding="async"></span>
+      <span class="sponsor"><img src="assets/img/sponsors/logo_fmh@2x.png" alt="FMH – Swiss Medical Association" loading="eager" decoding="async"></span>
+      <span class="sponsor"><img src="assets/img/sponsors/vsao-asmac.png" alt="VSAO / ASMAC" loading="eager" decoding="async"></span>
+      <span class="sponsor"><img src="assets/img/sponsors/medicus_original.svg" alt="medicus" loading="eager" decoding="async"></span>
+      <span class="sponsor"><img src="assets/img/sponsors/mediservice.svg" alt="mediservice vsao-asmac" loading="eager" decoding="async"></span>
+      <span class="sponsor"><img src="assets/img/sponsors/smpg_smpa.png" alt="SMPG / SMPA" loading="eager" decoding="async"></span>
     </div>
   </div>
 </section>
 
 <!-- SUBSCRIBE -->
 <section class="subscribe" id="subscribe">
-  <div>
+  <div class="subscribe__main">
     <p class="mono eyebrow">04 — SUBSCRIPTION</p>
-    <h2>Be first at the edge.</h2>
-    <p>Registration, speaker reveals and early-bird news, straight to your inbox.</p>
+    <!-- heading, text and fields come from the Sender form itself -->
+    <div class="subscribe__sender">
+      <div class="sender-form-field" data-sender-form-id="e9eb7e66db56b88cZeA"></div>
+    </div>
   </div>
-  <form class="subscribe__form" id="subForm">
-    <label class="sr" for="email">Email</label>
-    <input id="email" type="email" required placeholder="you@uzh.ch">
-    <button class="btn" type="submit">Subscribe <span>↗</span></button>
-    <p class="mono subscribe__ok" id="subOk" hidden>THANKS — YOU'RE ON THE LIST.</p>
-  </form>
+  <!-- floating astronaut: desktop/tablet only (hidden below 900px in style.css) -->
+  <div class="subscribe__astro" aria-hidden="true">
+    <picture>
+      <source srcset="assets/img/astronaut.webp" type="image/webp">
+      <img src="assets/img/astronaut.png" alt="" loading="lazy" decoding="async" width="532" height="640">
+    </picture>
+  </div>
 </section>
 </main>
 
@@ -225,7 +254,7 @@
   </div>
 </div>
 
-<script src="main.js"></script>
-<script src="mobile.js"></script>
+<script src="main.js?v=8"></script>
+<script src="mobile.js?v=8"></script>
 </body>
 </html>
